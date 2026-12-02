@@ -7,11 +7,22 @@
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "icon": "./assets/icon.png",
-    "splash": {"image": "./assets/splash-icon.png", "resizeMode": "contain", "backgroundColor": "#12432E"},
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#12432E"
+    },
     "android": {
       "package": "com.duma.store",
-      "adaptiveIcon": {"foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#12432E"}
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#12432E"
+      }
     },
-    "extra": {"eas": {"projectId": "SET_EAS_PROJECT_ID"}}
+    "extra": {
+      "eas": {
+        "projectId": "3fd09028-ad7f-4e3e-907d-c65ad93ea84b"
+      }
+    }
   }
 }
