@@ -1,1 +1,17 @@
-{"expo":{"name":"DUMA STORE","slug":"duma-store","scheme":"dumastore","version":"0.1.0","orientation":"portrait","userInterfaceStyle":"automatic","android":{"package":"com.duma.store","adaptiveIcon":{"backgroundColor":"#12432E"}},"splash":{"backgroundColor":"#12432E"},"extra":{"eas":{"projectId":"SET_EAS_PROJECT_ID"}}}}
+{
+  "expo": {
+    "name": "DUMA STORE",
+    "slug": "duma-store",
+    "scheme": "dumastore",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {"image": "./assets/splash-icon.png", "resizeMode": "contain", "backgroundColor": "#12432E"},
+    "android": {
+      "package": "com.duma.store",
+      "adaptiveIcon": {"foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#12432E"}
+    },
+    "extra": {"eas": {"projectId": "SET_EAS_PROJECT_ID"}}
+  }
+}
