@@ -11,6 +11,10 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm install
+      - name: Generate DUMA launcher and splash artwork
+        run: |
+          python -m pip install pillow
+          python apps/customer/scripts/generate-icons.py
       - run: npm install -g eas-cli
       - name: Build preview APK
         working-directory: apps/customer
