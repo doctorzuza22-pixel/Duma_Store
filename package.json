@@ -1,1 +1,13 @@
-{"name":"duma-store","private":true,"version":"0.1.0","workspaces":["apps/*","services/*"],"scripts":{"build:web":"npm run build --workspace @duma/seller && npm run build --workspace @duma/admin"}}
+{
+  "name": "duma-store",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "services/*"
+  ],
+  "scripts": {
+    "build:web": "npm run build --workspace @duma/seller && npm run build --workspace @duma/admin",
+    "build:api": "npm run build --workspace @duma/api"
+  }
+}
